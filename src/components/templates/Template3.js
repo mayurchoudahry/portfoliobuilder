@@ -246,7 +246,7 @@ export default function Template3({ data }) {
             viewport={{ once: true }}
             className="text-6xl md:text-8xl font-black mb-8 tracking-tight"
           >
-            LET'S CREATE
+            LET&apos;S CREATE
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 30 }}

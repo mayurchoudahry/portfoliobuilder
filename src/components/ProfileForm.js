@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { motion } from 'framer-motion';
+import Image from 'next/image';
 
 const toolsOptions = [
   'Adobe Photoshop', 'Adobe Illustrator', 'Adobe After Effects', 'Adobe Premiere Pro',
@@ -70,10 +71,13 @@ export default function ProfileForm({ data, updateData }) {
         <div className="flex items-center space-x-4">
           {data.profilePhoto && (
             <div className="w-16 h-16 rounded-full overflow-hidden bg-muted">
-              <img 
+              <Image 
                 src={data.profilePhoto} 
                 alt="Profile" 
+                width={64}
+                height={64}
                 className="w-full h-full object-cover"
+                priority
               />
             </div>
           )}

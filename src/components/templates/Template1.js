@@ -165,7 +165,7 @@ export default function Template1({ data }) {
         className="py-16 px-4 bg-muted/30"
       >
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl font-bold mb-6">Let's Work Together</h2>
+          <h2 className="text-3xl font-bold mb-6">Let&apos;s Work Together</h2>
           <p className="text-xl text-muted-foreground mb-8">
             Ready to bring your vision to life? Book a consultation with me.
           </p>

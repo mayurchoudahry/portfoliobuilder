@@ -247,7 +247,7 @@ export default function Template2({ data }) {
             viewport={{ once: true }}
             className="text-xl text-muted-foreground mb-12"
           >
-            Let's create something amazing together. Book your consultation now.
+            Let&apos;s create something amazing together. Book your consultation now.
           </motion.p>
           <CalendlyWidget />
         </div>
